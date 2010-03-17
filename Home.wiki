@@ -2,7 +2,10 @@
 
 This wiki collects all reports of unethical behaviors of corporations.
 
-We use 'grey' instead of 'black' because some of the information provided here may be false.
+We use 'grey' instead of 'black' for two reasons:
+
+* Some of the information provided here may be false.
+* Be aware of evils is important, but forgiving is also important.
 
 Everyone can edit this wiki (but you have to login using your bitbucket account first. Bitbucket supports login via OpenID.)
 
@@ -18,3 +21,19 @@ Everyone can edit this wiki (but you have to login using your bitbucket account 
 * wikipedia
 * blogs, forums, newspapers, magazines, etc
 * your own experiences
+
+== Greylist ==
+
+[[ASUS]]
+[[Apple]]
+[[BestBuy]]
+[[Creative]]
+[[Dell]]
+[[Foxconn]]
+[[Godaddy]]
+[[Samsung]]
+[[Siemens]]
+[[SpringerChina]]
+[[Tencent]]
+[[YahooChina]]
+
