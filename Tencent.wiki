@@ -21,4 +21,6 @@ http://en.wikipedia.org/wiki/Tencent_QQ#Controversies_and_criticisms
 
 It is reported that, soso, the search engine of Tencent, has an too aggressive spider, for example, 200 connections to one site at the same time.
 
+source: (in Chinese)
+
 http://oneleaf.blog.ubuntu.org.cn/2007/12/10/%e6%98%a8%e5%a4%a9%e7%bd%91%e7%ab%99%e7%bc%93%e6%85%a2%e3%80%82/

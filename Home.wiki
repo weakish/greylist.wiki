@@ -24,16 +24,16 @@ Everyone can edit this wiki (but you have to login using your bitbucket account 
 
 == Greylist ==
 
-[[ASUS]]
-[[Apple]]
-[[BestBuy]]
-[[Creative]]
-[[Dell]]
-[[Foxconn]]
-[[Godaddy]]
-[[Samsung]]
-[[Siemens]]
-[[SpringerChina]]
-[[Tencent]]
-[[YahooChina]]
+* [[ASUS]]
+* [[Apple]]
+* [[BestBuy]]
+* [[Creative]]
+* [[Dell]]
+* [[Foxconn]]
+* [[Godaddy]]
+* [[Samsung]]
+* [[Siemens]]
+* [[SpringerChina]]
+* [[Tencent]]
+* [[YahooChina]]
 
