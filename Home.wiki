@@ -13,6 +13,13 @@ Everyone can edit this wiki (but you have to login using your bitbucket account 
 
 [[http://corporatehallofshame.wikkii.com/|Hall of Shames for Corporations]]
 
+== Differences ==
+
+* greylist is quick but dirty.
+* greylist allows unconfirmed information.
+* greylist is backed up by hg. (So anyone can get a full copy of all evils and make hir own fork.)
+* greylist uses creole and supports openid.
+
 == Resources ==
 
 * [[http://www.stopcorporateabuse.org/|Corporate Accountability International]]
