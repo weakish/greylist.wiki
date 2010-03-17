@@ -2,7 +2,7 @@
 
 This wiki collects all reports of unethical behaviors of corporations.
 
-We use the 'grey' instead of 'black' because some of the information provided here may be false.
+We use 'grey' instead of 'black' because some of the information provided here may be false.
 
 Everyone can edit this wiki (but you have to login using your bitbucket account first. Bitbucket supports login via OpenID.)
 
