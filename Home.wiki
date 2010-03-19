@@ -35,6 +35,7 @@ Everyone can edit this wiki (but you have to login using your bitbucket account 
 * [[Apple]]
 * [[BestBuy]]
 * [[Bird]]
+* [[Canon]]
 * [[Coolpad]]
 * [[Creative]]
 * [[Dell]]
