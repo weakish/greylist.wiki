@@ -43,6 +43,7 @@ Everyone can edit this wiki (but you have to login using your bitbucket account 
 * [[Godaddy]]
 * [[Samsung]]
 * [[Siemens]]
+* [[Sony]]
 * [[SpringerChina]]
 * [[Tencent]]
 * [[YahooChina]]
