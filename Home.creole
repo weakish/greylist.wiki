@@ -11,7 +11,7 @@ Everyone can edit this wiki (but you have to login using your bitbucket account 
 
 == Similar projects ==
 
-[[http://corporatehallofshame.wikkii.com/|Hall of Shames for Corporations]]
+[[Hall of Shames for Corporations|http://corporatehallofshame.wikkii.com/]]
 
 == Differences ==
 
@@ -22,9 +22,9 @@ Everyone can edit this wiki (but you have to login using your bitbucket account 
 
 == Resources ==
 
-* [[http://www.stopcorporateabuse.org/|Corporate Accountability International]]
-* [[http://en.wikipedia.org/wiki/The_Government_Pension_Fund_of_Norway#Excluded_companies|Excluded companies of the Government Pension Fund of Norway]]
-* [[http://www.contractormisconduct.org|Federal Contractor Misconduct Database]]
+* [[Corporate Accountability International|http://www.stopcorporateabuse.org/]]
+* [[Excluded companies of the Government Pension Fund of Norway|http://en.wikipedia.org/wiki/The_Government_Pension_Fund_of_Norway#Excluded_companies]]
+* [[Federal Contractor Misconduct Database|http://www.contractormisconduct.org]]
 * wikipedia
 * blogs, forums, newspapers, magazines, etc
 * your own experiences
@@ -48,4 +48,3 @@ Everyone can edit this wiki (but you have to login using your bitbucket account 
 * [[SpringerChina]]
 * [[Tencent]]
 * [[YahooChina]]
-
