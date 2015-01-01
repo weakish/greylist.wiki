@@ -1,0 +1,51 @@
+== Greylist Wiki ==
+
+This wiki collects all reports of unethical behaviors of corporations.
+
+We use 'grey' instead of 'black' for two reasons:
+
+* Some of the information provided here may be false.
+* Be aware of evils is important, but forgiving is also important.
+
+Everyone can edit this wiki (but you have to login using your bitbucket account first. Bitbucket supports login via OpenID.)
+
+== Similar projects ==
+
+[[http://corporatehallofshame.wikkii.com/|Hall of Shames for Corporations]]
+
+== Differences ==
+
+* greylist is quick but dirty.
+* greylist allows unconfirmed information.
+* greylist is backed up by hg. (So anyone can get a full copy of all evils and make hir own fork.)
+* greylist uses creole and supports openid.
+
+== Resources ==
+
+* [[http://www.stopcorporateabuse.org/|Corporate Accountability International]]
+* [[http://en.wikipedia.org/wiki/The_Government_Pension_Fund_of_Norway#Excluded_companies|Excluded companies of the Government Pension Fund of Norway]]
+* [[http://www.contractormisconduct.org|Federal Contractor Misconduct Database]]
+* wikipedia
+* blogs, forums, newspapers, magazines, etc
+* your own experiences
+
+== Greylist ==
+
+* [[Apple]]
+* [[BestBuy]]
+* [[Bird]]
+* [[Canon]]
+* [[Coolpad]]
+* [[Creative]]
+* [[Dell]]
+* [[Foxconn]]
+* [[Haier]]
+* [[Godaddy]]
+* [[Samsung]]
+* [[Siemens]]
+* [[Sina]]
+* [[Sony]]
+* [[SpringerChina]]
+* [[Tencent]]
+* [[YahooChina]]
+
