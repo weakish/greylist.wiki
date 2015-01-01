@@ -2,10 +2,10 @@
 
 Quoted from [谷奥和新浪两篇文章引起的屎案][copy]:
 
-* 谷奥文章：http://www.guao.hk/posts/google-to-acquire-modu-patents-for-4-9-million.html （PDF）
-* 新浪文章：http://tech.sina.com.cn/t/2011-05-20/22455551831.shtml （PDF）
-* BGR原文：http://www.bgr.com/2011/05/19/google-to-acquire-modu-patents-for-4-9-million/ （PDF）
-* CrunchGear原文：http://www.crunchgear.com/2011/05/20/google-spends-4-9-million-on-modu-patent-portfolio/ （PDF）
+- 谷奥文章： [http://www.guao.hk/posts/google-to-acquire-modu-patents-for-4-9-million.html](http://www.guao.hk/posts/google-to-acquire-modu-patents-for-4-9-million.html) （PDF）
+- 新浪文章： [http://tech.sina.com.cn/t/2011-05-20/22455551831.shtml](http://tech.sina.com.cn/t/2011-05-20/22455551831.shtml) （PDF）
+- BGR原文： [http://www.bgr.com/2011/05/19/google-to-acquire-modu-patents-for-4-9-million/](http://www.bgr.com/2011/05/19/google-to-acquire-modu-patents-for-4-9-million/) （PDF）
+- CrunchGear原文： [http://www.crunchgear.com/2011/05/20/google-spends-4-9-million-on-modu-patent-portfolio/](http://www.crunchgear.com/2011/05/20/google-spends-4-9-million-on-modu-patent-portfolio/) （PDF）
 
 新浪说的是他们翻译的出处是CrunchGear的文章，而谷奥则是从BGR翻译的文章，尽管CrunchGear也是从BGR看来的消息，但BGR和CrunchGear的文章结构和说法完全不同，可是新浪的文章结构和说法与谷奥却惊人的相似。
 
@@ -17,8 +17,8 @@ Quoted from [谷奥和新浪两篇文章引起的屎案][copy]:
 
 4. 如果大家觉得前面几点比较牵强的话，那么重点来了，请看这句话：
 
-* BGR原文：“ Modu emerged in 2008 touting a peculiar modular cell phone that could be placed in a variety of sleeves to perform different functions”
-* CrunchGear原文：“Modu came up with a tiny modular cell phone that could slip into a number of different sleeves to be able to perform different actions and functions”
+- BGR原文：“ Modu emerged in 2008 touting a peculiar modular cell phone that could be placed in a variety of sleeves to perform different functions”
+- CrunchGear原文：“Modu came up with a tiny modular cell phone that could slip into a number of different sleeves to be able to perform different actions and functions”
 
 谷奥对 BGR 的翻译是：“能够以各种翻转变形的形式来实现不同的功能”。
 
@@ -32,12 +32,12 @@ Quoted from [谷奥和新浪两篇文章引起的屎案][copy]:
 
 5，结尾处（感谢读者 DavidJoy2000 在评论中的指出）
 
-* BGR 原文：Google is likely eyeing future Android functionality that might be made possible by its acquisition of Modu’s patent portfolio，原意是谷歌会着眼于利用收购来的 Modu 专利来开发 Android 的新功能。
-* CrunchGear 原文：expect that Google has new Android technology in the crosshairs with this patent portfolio acquisition 也说的是期待 Google 利用收购的专利来开发 Android 的新技术。
-* 谷奥翻译成了“来弥补 Android 缺失的专利”，实际也是一处错译。
-* 新浪的文章写的是“弥补Android系统存在的不足”，和谷奥的句子结构一样，虽然“编辑”过后念起来通顺不少，但是意思却还是和谷奥的错误翻译一模一样，这是为什么呢？
+- BGR 原文：Google is likely eyeing future Android functionality that might be made possible by its acquisition of Modu’s patent portfolio，原意是谷歌会着眼于利用收购来的 Modu 专利来开发 Android 的新功能。
+- CrunchGear 原文：expect that Google has new Android technology in the crosshairs with this patent portfolio acquisition 也说的是期待 Google 利用收购的专利来开发 Android 的新技术。
+- 谷奥翻译成了“来弥补 Android 缺失的专利”，实际也是一处错译。
+- 新浪的文章写的是“弥补Android系统存在的不足”，和谷奥的句子结构一样，虽然“编辑”过后念起来通顺不少，但是意思却还是和谷奥的错误翻译一模一样，这是为什么呢？
 
-[copy]: http://b.gkp.cc/2011/06/04/guao-and-sex-lang-similar-article/
+[copy]: [http://b.gkp.cc/2011/06/04/guao-and-sex-lang-similar-article/](http://b.gkp.cc/2011/06/04/guao-and-sex-lang-similar-article/)
 
 Quoted from [新浪“抄袭”谷奥事件全过程回放][history]:
 
@@ -85,4 +85,5 @@ Quoted from [新浪“抄袭”谷奥事件全过程回放][history]:
 
 事情的前因后果就是这样，如果还有下文的话我会给这篇写续来继续满足大家的好奇心和围观癖。现在回想起来，整个冲突过程都是和新浪科技发生的，谷奥的微博帐号从始至终遵章守法，为什么新浪微博也会一直和我们过去不直至下此狠手呢？我一直都没有搞明白。直到今天看了霍炬写的 blog 我才恍然大悟，原来他们都姓“新浪”。
 
-[history]: http://b.gkp.cc/2011/06/10/june-2011-guao-sina-playback/
+[history]: [http://b.gkp.cc/2011/06/10/june-2011-guao-sina-playback/](http://b.gkp.cc/2011/06/10/june-2011-guao-sina-playback/)
+

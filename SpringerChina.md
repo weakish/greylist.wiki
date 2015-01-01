@@ -1,17 +1,14 @@
-Springer China cuts a department, but they cannot fire a pregnant editor
-in that department due to labour laws.  So the managers assign a new job
-to the pregnant editor: cleaning the toilet.   
+Springer China cuts a department, but they cannot fire a pregnant editor in that department due to labour laws. So the managers assign a new job to the pregnant editor: cleaning the toilet.
 
 source: (in Chinese)
 
-http://millenniumdark.blog.ubuntu.org.cn/2007/08/14/springer%e6%b4%be%e5%ad%95%e5%a9%a6%e7%b7%a8%e8%bc%af%e6%8e%83%e5%bb%81%e6%89%80/
+[http://millenniumdark.blog.ubuntu.org.cn/2007/08/14/springer%e6%b4%be%e5%ad%95%e5%a9%a6%e7%b7%a8%e8%bc%af%e6%8e%83%e5%bb%81%e6%89%80/](http://millenniumdark.blog.ubuntu.org.cn/2007/08/14/springer%e6%b4%be%e5%ad%95%e5%a9%a6%e7%b7%a8%e8%bc%af%e6%8e%83%e5%bb%81%e6%89%80/)
 
-----
+* * *
 
 local mirror of the above page:
 
-
-http://news.xinhuanet.com/employment/2007-08/02/content_6464396.htm
+[http://news.xinhuanet.com/employment/2007-08/02/content\_6464396.htm](http://news.xinhuanet.com/employment/2007-08/02/content_6464396.htm)
 
 上面是新華網的報道，說是“某公司”。其實就是springer中國公司。
 
